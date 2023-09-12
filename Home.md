@@ -21,13 +21,13 @@ Configura un Entorno Virtual (Opcional, pero recomendado):
 Si aún no tienes un entorno virtual configurado, puedes crear uno para este proyecto para evitar conflictos con otras dependencias de Django. Abre una terminal y ejecuta los siguientes comandos:
 
 bash:
-# Instala virtualenv si aún no lo tienes
+Instala virtualenv si aún no lo tienes
 pip install virtualenv
 
-# Crea un nuevo entorno virtual (sustituye 'nombre_entorno' por el nombre que desees)
+Crea un nuevo entorno virtual (sustituye 'nombre_entorno' por el nombre que desees)
 virtualenv nombre_entorno
 
-# Activa el entorno virtual
+Activa el entorno virtual
 source nombre_entorno/bin/activate  # En Windows: nombre_entorno\Scripts\activate
 
 Instala Django:
@@ -59,7 +59,7 @@ Abre el archivo settings.py de tu proyecto y agrega las bibliotecas instaladas e
 python
 Copy code
 INSTALLED_APPS = [
-    # ... Otras aplicaciones ...
+    ... Otras aplicaciones ...
     'widget_tweaks',
     'sqlparse',
 ]
