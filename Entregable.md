@@ -1,7 +1,7 @@
 # Entregable # 1 – Arquitectura MVC
 
 ## Logo equipo
-![Logo](https://drive.google.com/file/d/1w6MRt8PpuVGY2iALqEEDitcur_ICi8ok/view?usp=sharing)
+![banner1](https://github.com/ysnovaa/techmond/assets/73599932/f7ccebfb-cc4d-4410-8b59-32bfe2f2afe4)
 
 ## Concepto del Proyecto:
 ### El proyecto consiste en crear una página web de comercio electrónico dedicada a la venta de accesorios y repuestos para computadoras. Esta plataforma permitirá a los clientes encontrar una amplia gama de productos relacionados con la informática, como cables, adaptadores, teclados, mouse, discos duros, tarjetas gráficas, memorias RAM, y más. Los clientes podrán navegar, buscar productos, realizar compras en línea de manera segura y recibir los productos en la comodidad de sus hogares.
